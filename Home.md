@@ -14,7 +14,17 @@ Android приложение на языке Kotlin, которое облегч
 * смена камеры на фронтальную
 * включение вспышки в разных режимах
 
-Репозиторий: https://github.com/moevm/mse_photographer_assistant  
-Последняя презентация:  
+***
+## Презентации итераций проекта
+№1: https://docs.google.com/presentation/d/1yY1mCA1XEdwlaFJfQpmgzMiUCnLKO88BO7G__Eb3QTs/edit?usp=sharing
+
+№2: https://docs.google.com/presentation/d/1mM8gtxkjw4rbS6Y6F9gFeJ8sslrb1wTdH4F41x6eFOA/edit?usp=sharing
+
+№3 (заключительная): https://docs.google.com/presentation/d/1gyOsJBB-ZxNqzvvtY7OeixtDgNUTa5pSzzaLDhVTLNo/edit?usp=sharing
+
+## Репозиторий
+https://github.com/moevm/mse_photographer_assistant  
+***
+
 
 ![](https://pp.userapi.com/c851136/v851136199/6ed7c/ZU8ZETlJaU8.jpg)
