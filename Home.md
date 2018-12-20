@@ -15,12 +15,8 @@ Android приложение на языке Kotlin, которое облегч
 * включение вспышки в разных режимах
 
 ***
-## Презентации итераций проекта
-Итерация №1: https://docs.google.com/presentation/d/1yY1mCA1XEdwlaFJfQpmgzMiUCnLKO88BO7G__Eb3QTs/edit?usp=sharing
-
-Итерация №2: https://docs.google.com/presentation/d/1mM8gtxkjw4rbS6Y6F9gFeJ8sslrb1wTdH4F41x6eFOA/edit?usp=sharing
-
-Итерация №3 (заключительная): https://docs.google.com/presentation/d/1gyOsJBB-ZxNqzvvtY7OeixtDgNUTa5pSzzaLDhVTLNo/edit?usp=sharing
+## Заключительная презентация проекта 
+https://docs.google.com/presentation/d/1gyOsJBB-ZxNqzvvtY7OeixtDgNUTa5pSzzaLDhVTLNo/edit?usp=sharing
 
 ## Репозиторий
 https://github.com/moevm/mse_photographer_assistant  
