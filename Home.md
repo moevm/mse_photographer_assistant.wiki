@@ -16,7 +16,7 @@ Android приложение на языке Kotlin, которое облегч
 
 ***
 ## Заключительная презентация проекта 
-https://docs.google.com/presentation/d/1gyOsJBB-ZxNqzvvtY7OeixtDgNUTa5pSzzaLDhVTLNo/edit?usp=sharing
+https://github.com/moevm/mse_photographer_assistant/blob/master/PhotographerAssistant.pdf
 
 ## Репозиторий
 https://github.com/moevm/mse_photographer_assistant  
