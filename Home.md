@@ -16,4 +16,5 @@ Android приложение на языке Kotlin, которое облегч
 
 Репозиторий: https://github.com/moevm/mse_photographer_assistant  
 Последняя презентация:  
-![](https://files.slack.com/files-pri/TCTRMSJ4U-FESEU9X08/screenshot_2018-12-13-19-02-20.png)
+
+![](https://pp.userapi.com/c851136/v851136199/6ed7c/ZU8ZETlJaU8.jpg)
